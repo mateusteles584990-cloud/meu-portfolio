@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<style>
+
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f0f4f8;
+    color: #333333;
+}
+
+.foto-principal {
+    max-width: 60%;
+    display: block;
+    margin: 0 auto 30px auto;
+    border-radius: 10px;
+}
+
+h1, h3 {
+	color: #2563eb;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.projeto {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.projeto h4 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    color: #2563eb;
+}
+
+.projeto p {
+    margin: 0 0 15px 0;
+    color: #666;
+}
+
+.botao-projeto {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.botao-projeto:hover {
+    background-color: #1d4ed8;
+}
+
+.imagem-projeto {
+    margin-top: 15px;
+    display: none;
+}
+
+.imagem-projeto img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+
+</style>
+
+<title> Meu portfólio! </title>
+
+</head>
+
+<body>
+
+<img class="foto-principal"src="programacao.jpg" alt="programacao1">
+
+<h1> Mateus </h1>
+
+<p> Estudante de programação </p>
+
+<h3>Sobre Mim</h3>
+<p>Sou o Mateus, estou em transição de carreira e apaixonado por tecnologia. Comecei estudando Python por conta própria e venho construindo projetos práticos para aprender cada vez mais. Acredito que a persistência e a prática constante são os caminhos para o conhecimento. Meu objetivo é crescer na área de tecnologia e construir soluções que ajudem as pessoas.</p>
+
+
+<h3> Meus Projetos </h3>
+<div class="projeto">
+    <h4>🖩 Calculadora</h4>
+    <p>Versão terminal e interface gráfica</p>
+    <button class="botao-projeto" onclick="mostrarImagem('calc')">Ver projeto</button>
+    <div id="imagem-calc" class="imagem-projeto">
+       <img src="calc-codigo.jpeg" alt="Código da Calculadora">
+       <img src="calc-funcioando.jpeg" alt="Calculadora funcionando">
+
+    </div>
+
+</div>
+
+<div class="projeto">
+    <h4>🛒 Lista de Compras</h4>
+    <p>Adicionar, remover e visualizar itens</p>
+    <button class="botao-projeto" onclick="mostrarImagem('compras')">Ver projeto</button>
+    <div id="imagem-compras" class="imagem-projeto">
+        <img src="compras-codigo.jpeg" alt="Código da Lista de Compras">
+        <img src="compras-tela.jpeg" alt="Lista de Compras funcionando">
+	<img src="compras-telas.jpeg" alt="Lista de Compras funcionando">
+    </div>
+</div>
+
+<div class="projeto">
+    <h4>🏦 Sistema Bancário</h4>
+    <p>Cadastro, login e histórico</p>
+    <button class="botao-projeto" onclick="mostrarImagem('banco')">Ver projeto</button>
+    <div id="imagem-banco" class="imagem-projeto">
+	<img src="banco-codigo.jpeg" alt="Código do Sistema Bancário">
+        <img src="banco-tela.jpeg" alt="Sistema Bancário funcionando">
+	<img src="banco-telas.jpeg" alt="Sistema Bancário funcionando">
+    </div>
+</div>
+
+<h3>Contato</h3>
+
+<a href="https://www.linkedin.com/in/mateus-teles-dev">Clica aqui!</a>
+
+</body>
+
+<script>
+function mostrarImagem(nome) {
+    const caixa = document.getElementById('imagem-' + nome);
+    if (caixa.style.display === 'block') {
+        caixa.style.display = 'none';
+    } else {
+        caixa.style.display = 'block';
+    }
+}
+</script>
+
+
+</html>
